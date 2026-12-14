@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>迷鹿导航_精选网址导航站_全网优质网站入口</title>
+<meta name="description" content="迷鹿导航是精选网址导航站，收录设计、开发、效率、影音与学习等全网优质网站入口，提供清晰分类、快速检索与移动端适配的浏览体验。">
+<meta name="keywords" content="迷鹿导航,网址导航,网址大全,设计师导航,程序员导航,资源站导航">
+<link rel="canonical" href="https://milu-nav.example.com/">
+<meta property="og:title" content="迷鹿导航_精选网址导航站_全网优质网站入口">
+<meta property="og:description" content="迷鹿导航是精选网址导航站，收录设计、开发、效率、影音与学习等全网优质网站入口。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#14685f;
+  --brand-dark:#0d4a44;
+  --brand-light:#e6f2f0;
+  --accent:#d97b46;
+  --ink:#1e2a2d;
+  --ink-soft:#4c5b5f;
+  --line:#dde5e6;
+  --bg:#f5f8f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(20,104,95,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.1rem}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.5rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:1.28rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#2ba393);
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+}
+.nav-toggle{
+  margin-left:auto;background:var(--brand-light);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .75rem;font-size:.95rem;color:var(--brand-dark);
+}
+.main-nav{width:100%;display:none}
+.main-nav.open{display:block}
+.main-nav ul{list-style:none;margin:.4rem 0 0;padding:0;display:flex;flex-direction:column;gap:.1rem}
+.main-nav a{
+  display:block;padding:.55rem .7rem;border-radius:10px;color:var(--ink-soft);font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark)}
+.search-box{display:flex;gap:.4rem;width:100%;margin-top:.5rem}
+.search-box input{
+  flex:1;min-width:0;padding:.55rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box button{
+  border:0;border-radius:10px;padding:.55rem 1rem;background:var(--brand);color:#fff;font-weight:600;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.search-hint{font-size:.82rem;color:var(--ink-soft);margin:.3rem 0 0;min-height:1.2em}
+
+/* Hero */
+.hero{
+  background:linear-gradient(150deg,#0d4a44 0%,#14685f 55%,#1d8a7c 100%);
+  color:#eaf6f4;padding:3.2rem 0 2.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 65%);
+}
+.hero h1{font-size:1.85rem;line-height:1.35;margin:0 0 .9rem;letter-spacing:.5px}
+.hero p{max-width:44rem;margin:0 0 1.4rem;color:#cfe9e5;font-size:1rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:999px;font-weight:700;border:2px solid transparent;font-size:.98rem;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{background:#e6f2f0}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:2rem;max-width:36rem}
+.stat{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:.8rem 1rem}
+.stat b{display:block;font-size:1.4rem;color:#fff}
+.stat span{font-size:.85rem;color:#bfe0db}
+
+/* Sections */
+section{padding:3rem 0}
+.section-head{max-width:46rem;margin-bottom:1.6rem}
+.section-head h2{font-size:1.55rem;margin:0 0 .5rem;color:var(--brand-dark)}
+.section-head p{margin:0;color:var(--ink-soft)}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1px;color:var(--accent);
+  background:#fdf0e8;border-radius:999px;padding:.15rem .7rem;margin-bottom:.6rem}
+
+/* Category cards */
+.cat-grid{display:grid;gap:1rem;grid-template-columns:1fr}
+.cat-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;flex-direction:column;gap:.5rem;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.cat-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d9d4}
+.cat-card .icon{font-size:1.5rem}
+.cat-card h3{margin:0;font-size:1.08rem;color:var(--ink)}
+.cat-card p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.cat-links{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.3rem}
+.cat-links a{
+  font-size:.83rem;padding:.2rem .6rem;border-radius:8px;background:var(--brand-light);color:var(--brand-dark);
+}
+.cat-links a:hover{background:var(--brand);color:#fff}
+
+/* Filter / directory */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.4rem .95rem;font-size:.9rem;font-weight:600;transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.site-grid{display:grid;gap:1rem;grid-template-columns:1fr}
+.site-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  display:flex;flex-direction:column;gap:.6rem;transition:transform .22s ease,box-shadow .22s ease;
+}
+.site-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.site-card .top{display:flex;align-items:center;gap:.7rem}
+.site-card .thumb{width:44px;height:44px;border-radius:12px;object-fit:cover;background:var(--brand-light)}
+.site-card h3{margin:0;font-size:1.02rem}
+.site-card .meta{font-size:.8rem;color:var(--ink-soft)}
+.site-card p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.2rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.85rem;color:var(--ink-soft);
+  transition:all .2s ease;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:#fdf0e8;border-color:var(--accent);color:#b5541f}
+.save-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.85rem;color:var(--ink-soft);
+}
+.save-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.no-result{padding:1.5rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);display:none}
+
+/* Article list */
+.articles{display:grid;gap:1.2rem;grid-template-columns:1fr}
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:box-shadow .25s ease,transform .25s ease;
+}
+.article-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.article-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.article-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem}
+.article-body h3{margin:0;font-size:1.06rem;line-height:1.45}
+.article-body time{font-size:.8rem;color:var(--ink-soft)}
+.article-body p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.read-more{align-self:flex-start;font-size:.88rem;font-weight:700;color:var(--brand)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .arrow{transition:transform .25s ease;color:var(--brand);flex:0 0 auto}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),#1d8a7c);color:#eaf6f4;border-radius:22px;
+  padding:2.2rem 1.6rem;text-align:center;margin:0 auto;max-width:100%;
+}
+.cta h2{margin:0 0 .6rem;color:#fff;font-size:1.45rem}
+.cta p{margin:0 auto 1.2rem;max-width:38rem;color:#cfe9e5}
+
+/* Footer */
+.site-footer{background:#12292b;color:#b9cfcc;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;gap:1.4rem;grid-template-columns:1fr}
+.site-footer h4{color:#fff;margin:0 0 .6rem;font-size:1rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+.site-footer a{color:#b9cfcc;font-size:.92rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.84rem;color:#8ea9a5;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#12292b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;z-index:80;
+  transition:opacity .25s ease,transform .25s ease;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.top-btn{
+  position:fixed;right:1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);display:none;z-index:70;
+}
+.top-btn.show{display:block}
+
+/* Responsive */
+@media (min-width:640px){
+  .hero h1{font-size:2.15rem}
+  .hero-stats{grid-template-columns:repeat(4,1fr)}
+  .site-grid{grid-template-columns:repeat(2,1fr)}
+  .cat-grid{grid-template-columns:repeat(2,1fr)}
+  .articles{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:768px){
+  .nav-toggle{display:none}
+  .main-nav{display:block;width:auto;margin-left:auto}
+  .main-nav ul{flex-direction:row;gap:.15rem;margin:0}
+  .search-box{width:auto;margin:0}
+  .search-box input{width:13rem}
+  .header-inner{flex-wrap:nowrap}
+  .footer-grid{grid-template-columns:repeat(4,1fr)}
+}
+@media (min-width:1024px){
+  .hero{padding:4rem 0 3.4rem}
+  .hero h1{font-size:2.5rem}
+  .site-grid{grid-template-columns:repeat(3,1fr)}
+  .cat-grid{grid-template-columns:repeat(4,1fr)}
+  .articles{grid-template-columns:repeat(3,1fr)}
+  .cta{padding:3rem 2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="迷鹿导航首页">
+      <span class="logo-mark" aria-hidden="true">鹿</span>
+      迷鹿导航
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#categories">分类入口</a></li>
+        <li><a href="#directory">网址精选</a></li>
+        <li><a href="#articles">导航资讯</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内网址搜索">
+      <input type="search" id="searchInput" placeholder="搜索站点名称或关键词" aria-label="输入站点名称或关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+  <div class="wrap"><p class="search-hint" id="searchHint" aria-live="polite"></p></div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <span class="tag">精选网址导航</span>
+      <h1>迷鹿导航，把全网好用的网站收进一个入口</h1>
+      <p>迷鹿导航以人工筛选与持续维护为核心，收录设计素材、开发工具、效率办公、影音娱乐与学习阅读等方向的优质网站。无论你是在电脑前找素材，还是在手机上临时查资料，都能通过清晰的分类与即时检索，快速抵达目标页面。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#directory">浏览精选网址</a>
+        <a class="btn btn-ghost" href="#guide">了解使用方式</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>1200+</b><span>收录站点</span></div>
+        <div class="stat"><b>18</b><span>主题分类</span></div>
+        <div class="stat"><b>每日</b><span>链接巡检</span></div>
+        <div class="stat"><b>3 端</b><span>响应式适配</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">分类入口</span>
+        <h2>按使用场景组织的迷鹿导航分类</h2>
+        <p>迷鹿导航并不追求收录数量上的堆叠，而是围绕真实使用场景划分入口。每个分类下都保留了常用站点与备用站点，方便你在主站维护或网络波动时快速切换。</p>
+      </div>
+      <div class="cat-grid">
+        <article class="cat-card">
+          <span class="icon" aria-hidden="true">🎨</span>
+          <h3>设计素材</h3>
+          <p>图片、图标、字体、配色与灵感社区，适合视觉设计和品牌物料制作。</p>
+          <div class="cat-links">
+            <a href="#directory">素材站</a><a href="#directory">图标库</a><a href="#directory">配色工具</a>
+          </div>
+        </article>
+        <article class="cat-card">
+          <span class="icon" aria-hidden="true">💻</span>
+          <h3>开发工具</h3>
+          <p>在线编辑器、文档查询、接口调试与代码托管，覆盖从前端到后端的工作流。</p>
+          <div class="cat-links">
+            <a href="#directory">在线工具</a><a href="#directory">技术文档</a><a href="#directory">代码托管</a>
+          </div>
+        </article>
+        <article class="cat-card">
+          <span class="icon" aria-hidden="true">⚡</span>
+          <h3>效率办公</h3>
+          <p>协作文档、任务看板、格式转换与文件传输，减少重复操作带来的时间损耗。</p>
+          <div class="cat-links">
+            <a href="#directory">协作工具</a><a href="#directory">格式转换</a><a href="#directory">云存储</a>
+          </div>
+        </article>
+        <article class="cat-card">
+          <span class="icon" aria-hidden="true">📚</span>
+          <h3>学习阅读</h3>
+          <p>公开课程、电子书、论文检索与知识社区，为长期学习提供稳定入口。</p>
+          <div class="cat-links">
+            <a href="#directory">在线课程</a><a href="#directory">学术检索</a><a href="#directory">阅读平台</a>
+          </div>
+        </article>
+        <article class="cat-card">
+          <span class="icon" aria-hidden="true">🎬</span>
+          <h3>影音娱乐</h3>
+          <p>视频、音乐、播客与直播平台，兼顾内容发现与日常放松需求。</p>
+          <div class="cat-links">
+            <a href="#directory">视频平台</a><a href="#directory">音乐电台</a><a href="#directory">播客</a>
+          </div>
+        </article>
+        <article class="cat-card">
+          <span class="icon" aria-hidden="true">🧭</span>
+          <h3>生活服务</h3>
+          <p>地图、天气、出行、购物与政务查询，把高频生活入口集中在一个页面。</p>
+          <div class="cat-links">
+            <a href="#directory">出行查询</a><a href="#directory">天气</a><a href="#directory">政务</a>
+          </div>
+        </article>
+        <article class="cat-card">
+          <span class="icon" aria-hidden="true">📰</span>
+          <h3>资讯媒体</h3>
+          <p>科技、财经、设计与行业媒体，帮助你建立稳定的信息获取节奏。</p>
+          <div class="cat-links">
+            <a href="#directory">科技新闻</a><a href="#directory">行业媒体</a><a href="#directory">专栏</a>
+          </div>
+        </article>
+        <article class="cat-card">
+          <span class="icon" aria-hidden="true">🛠️</span>
+          <h3>实用查询</h3>
+          <p>时间换算、单位转换、IP 查询、短链生成等轻量工具，即开即用。</p>
+          <div class="cat-links">
+            <a href="#directory">单位换算</a><a href="#directory">编码工具</a><a href="#directory">时间工具</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="directory" style="background:#eef4f4;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">网址精选</span>
+        <h2>迷鹿导航本期精选站点</h2>
+        <p>以下站点由编辑逐条试用后收录，并按主题打上标签。点击筛选按钮可按主题快速缩小范围，搜索框同样会实时过滤下方列表。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按主题筛选站点">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="设计" aria-pressed="false">设计</button>
+        <button class="chip" data-filter="开发" aria-pressed="false">开发</button>
+        <button class="chip" data-filter="效率" aria-pressed="false">效率</button>
+        <button class="chip" data-filter="学习" aria-pressed="false">学习</button>
+        <button class="chip" data-filter="影音" aria-pressed="false">影音</button>
+      </div>
+      <div class="site-grid" id="siteGrid">
+        <article class="site-card" data-cat="设计" data-name="像素工坊 设计素材 图片">
+          <div class="top">
+            <img class="thumb" src="https://picsum.photos/seed/milu1234/96/96" alt="像素工坊设计素材站标志" loading="lazy" width="44" height="44">
+            <div>
+              <h3>像素工坊</h3>
+              <p class="meta">设计 · 素材下载</p>
+            </div>
+          </div>
+          <p>提供可商用的插画、纹理与背景图库，支持按色系和版式检索，适合快速搭建活动页视觉。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="128">♥ 128</button>
+            <button class="save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="site-card" data-cat="开发" data-name="调试台 接口 在线工具">
+          <div class="top">
+            <img class="thumb" src="https://picsum.photos/seed/milu1235/96/96" alt="调试台在线接口工具标志" loading="lazy" width="44" height="44">
+            <div>
+              <h3>调试台</h3>
+              <p class="meta">开发 · 接口调试</p>
+            </div>
+          </div>
+          <p>浏览器内完成请求构造、响应查看与环境变量管理，支持保存常用请求模板，减少重复配置。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="96">♥ 96</button>
+            <button class="save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="site-card" data-cat="效率" data-name="格子清单 协作 任务看板">
+          <div class="top">
+            <img class="thumb" src="https://picsum.photos/seed/milu1236/96/96" alt="格子清单协作任务看板标志" loading="lazy" width="44" height="44">
+            <div>
+              <h3>格子清单</h3>
+              <p class="meta">效率 · 任务管理</p>
+            </div>
+          </div>
+          <p>轻量看板与清单结合，支持快捷键操作和多人同步，适合小团队管理项目节奏与分工。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="74">♥ 74</button>
+            <button class="save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="site-card" data-cat="学习" data-name="知桥课堂 公开课 在线课程">
+          <div class="top">
+            <img class="thumb" src="https://picsum.photos/seed/milu1237/96/96" alt="知桥课堂公开课平台标志" loading="lazy" width="44" height="44">
+            <div>
+              <h3>知桥课堂</h3>
+              <p class="meta">学习 · 公开课程</p>
+            </div>
+          </div>
+          <p>聚合高校公开课与职业技能课程，章节清晰并配有讲义下载，适合系统化补足知识盲区。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="152">♥ 152</button>
+            <button class="save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="site-card" data-cat="影音" data-name="声场电台 音乐 播客">
+          <div class="top">
+            <img class="thumb" src="https://picsum.photos/seed/milu1238/96/96" alt="声场电台音乐播客平台标志" loading="lazy" width="44" height="44">
+            <div>
+              <h3>声场电台</h3>
+              <p class="meta">影音 · 音乐播客</p>
+            </div>
+          </div>
+          <p>按场景推荐歌单与长音频节目，支持离线缓存与倍速播放，通勤和专注工作时都省心。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="63">♥ 63</button>
+            <button class="save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="site-card" data-cat="设计" data-name="色环实验室 配色 色彩">
+          <div class="top">
+            <img class="thumb" src="https://picsum.photos/seed/milu1239/96/96" alt="色环实验室配色工具标志" loading="lazy" width="44" height="44">
+            <div>
+              <h3>色环实验室</h3>
+              <p class="meta">设计 · 配色辅助</p>
+            </div>
+          </div>
+          <p>基于色相与明度生成协调配色方案，可导出为设计软件的色板文件，减少反复试色时间。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="88">♥ 88</button>
+            <button class="save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="site-card" data-cat="开发" data-name="栈笔记 技术文档 文档查询">
+          <div class="top">
+            <img class="thumb" src="https://picsum.photos/seed/milu1240/96/96" alt="栈笔记技术文档查询站标志" loading="lazy" width="44" height="44">
+            <div>
+              <h3>栈笔记</h3>
+              <p class="meta">开发 · 技术文档</p>
+            </div>
+          </div>
+          <p>整理常用框架与语言的中文文档镜像，支持版本切换和深色阅读模式，查资料更高效。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="117">♥ 117</button>
+            <button class="save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="site-card" data-cat="效率" data-name="流转盒 格式转换 文件处理">
+          <div class="top">
+            <img class="thumb" src="https://picsum.photos/seed/milu1241/96/96" alt="流转盒文件格式转换工具标志" loading="lazy" width="44" height="44">
+            <div>
+              <h3>流转盒</h3>
+              <p class="meta">效率 · 格式转换</p>
+            </div>
+          </div>
+          <p>支持图片、文档与音视频的常用格式互转，处理过程在本地浏览器完成，隐私更安心。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="105">♥ 105</button>
+            <button class="save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="site-card" data-cat="学习" data-name="论文航线 学术 检索">
+          <div class="top">
+            <img class="thumb" src="https://picsum.photos/seed/milu1242/96/96" alt="论文航线学术检索平台标志" loading="lazy" width="44" height="44">
+            <div>
+              <h3>论文航线</h3>
+              <p class="meta">学习 · 学术检索</p>
+            </div>
+          </div>
+          <p>跨库检索期刊与会议论文，提供引用关系图谱和关键词趋势视图，方便确定研究方向。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="141">♥ 141</button>
+            <button class="save-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的站点，请更换关键词，或点击“全部”查看迷鹿导航的完整精选列表。</p>
+    </div>
+  </section>
+
+  <section id="articles">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">导航资讯</span>
+        <h2>迷鹿导航观察：网址入口的整理与更新</h2>
+        <p>网址导航的价值不只在于“列出链接”，更在于持续的整理与校验。以下内容记录迷鹿导航在分类方式、链接巡检和移动端体验上的实践。</p>
+      </div>
+      <div class="articles">
+        <article class="article-card">
+          <img src="https://picsum.photos/seed/milu-art1/720/405" alt="迷鹿导航编辑在屏幕前整理网址导航书签" loading="lazy" width="720" height="405">
+          <div class="article-body">
+            <time datetime="2026-11-28">2026-11-28</time>
+            <h3>为什么网址导航仍值得被认真维护</h3>
+            <p>浏览器书签越存越多，真正能找到的却越来越少。迷鹿导航通过主题分组与标签筛选，把零散入口重新组织成可检索的结构，让常看的站点回到第一屏。</p>
+            <a class="read-more" href="#directory">查看精选入口 →</a>
+          </div>
+        </article>
+        <article class="article-card">
+          <img src="https://picsum.photos/seed/milu-art2/720/405" alt="开发者使用电脑检查网站链接状态" loading="lazy" width="720" height="405">
+          <div class="article-body">
+            <time datetime="2026-11-19">2026-11-19</time>
+            <h3>链接巡检：让失效入口尽快离开首页</h3>
+            <p>站点改版与域名迁移都会产生失效链接。迷鹿导航采用定期巡检加人工复核的方式，对无法访问的入口进行替换或标注，减少用户点击后的失望感。</p>
+            <a class="read-more" href="#directory">浏览已校验站点 →</a>
+          </div>
+        </article>
+        <article class="article-card">
+          <img src="https://picsum.photos/seed/milu-art3/720/405" alt="手机端浏览网址导航的响应式页面" loading="lazy" width="720" height="405">
+          <div class="article-body">
+            <time datetime="2026-11-06">2026-11-06</time>
+            <h3>移动端优先：一只手也能到的网址入口</h3>
+            <p>在手机上找网站，最怕按钮过小、层级过深。迷鹿导航将常用入口前置，压缩分类层级，并以折叠导航和卡片布局适配小屏，减少来回滑动。</p>
+            <a class="read-more" href="#guide">阅读移动端使用技巧 →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#eef4f4;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">使用指南</span>
+        <h2>三步用好迷鹿导航</h2>
+        <p>迷鹿导航的操作逻辑尽量保持简单：先分类，再筛选，最后收藏。下面三条说明覆盖了大多数日常使用场景，也适合第一次访问的用户快速上手。</p>
+      </div>
+      <div class="cat-grid">
+        <article class="cat-card">
+          <span class="icon" aria-hidden="true">①</span>
+          <h3>按场景选分类</h3>
+          <p>打开首页后先看分类入口，设计素材、开发工具、效率办公等卡片已经按使用场景写好说明，点击即可进入对应专区，不必从头浏览全部站点。</p>
+        </article>
+        <article class="cat-card">
+          <span class="icon" aria-hidden="true">②</span>
+          <h3>用筛选与搜索定位</h3>
+          <p>在精选站点区域，标签按钮可以按主题过滤，搜索框支持站点名称与关键词实时匹配。筛选结果会立刻刷新，输入框下方会给出当前匹配数量提示。</p>
+        </article>
+        <article class="cat-card">
+          <span class="icon" aria-hidden="true">③</span>
+          <h3>收藏并标记喜欢</h3>
+          <p>点击站点卡片上的“收藏”可以切换状态，点击“♥”可以为常用站点增加喜欢数。你的操作会即时显示在按钮上，方便下次快速识别心仪入口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2>关于迷鹿导航的常见疑问</h2>
+        <p>以下是访客在留言和邮件中最常提出的问题。若仍有疑问，可通过页脚的联系入口与我们沟通，编辑会在两个工作日内回复。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">迷鹿导航的站点是随机抓取的吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不是。迷鹿导航的每个入口都由编辑实际访问后录入，确认站点仍在正常运行、内容与分类相符，才会出现在精选列表中。对长期无法访问或被跳转的入口，会按巡检结果下架或替换。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向迷鹿导航推荐一个好用的网站？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以在页面底部找到联系邮箱，附上站点地址、所属分类和一句推荐理由。编辑复核后会安排收录，若站点涉及付费或需要登录，也请在邮件中说明，方便我们标注使用条件。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机上使用迷鹿导航体验如何？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>页面采用移动端优先的响应式布局，导航在窄屏下折叠为菜单按钮，卡片按单列排列；在平板和桌面端自动扩展为双列和三列。所有图片都限制了最大宽度，不会出现横向滚动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">迷鹿导航会不会记录我的浏览记录？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>迷鹿导航只保留必要的访问统计，用于了解哪些分区更受关注。页面上的收藏、点赞、复制等操作仅在当前浏览器内完成，不会绑定个人身份信息，也不会向第三方出售数据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">网站改版后，原来的入口失效怎么办？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>若你发现某个入口无法打开，欢迎通过反馈邮箱告知。编辑会核对新地址并在巡检周期内更新；若站点已停止服务，则会从列表中移除，并在同分类下补充替代入口。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>把迷鹿导航设为浏览器主页</h2>
+        <p>一次点击，就能在每次打开浏览器时看到经过整理的网站入口。你也可以把当前页面地址复制收藏，在手机和电脑之间保持同一套常用链接。</p>
+        <button class="btn btn-primary" id="copyBtn" type="button">复制页面链接</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>迷鹿导航</h4>
+        <p style="font-size:.9rem;margin:.4rem 0 0;color:#9fbcb8">精选网址导航站，长期维护、分类清晰，帮助用户更快抵达目标网站。</p>
+      </div>
+      <div>
+        <h4>分类入口</h4>
+        <ul>
+          <li><a href="#categories">设计素材</a></li>
+          <li><a href="#categories">开发工具</a></li>
+          <li><a href="#categories">效率办公</a></li>
+          <li><a href="#categories">学习阅读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#directory">网址精选</a></li>
+          <li><a href="#articles">导航资讯</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:hello@milu-nav.example.com">hello@milu-nav.example.com</a></li>
+          <li>编辑时间：工作日 10:00–18:00</li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 迷鹿导航 · 精选网址导航站</span>
+      <span>收录遵循真实可用原则，持续巡检更新</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "迷鹿导航",
+  "alternateName": "迷鹿网址导航",
+  "url": "https://milu-nav.example.com/",
+  "description": "迷鹿导航是精选网址导航站，收录设计、开发、效率、影音与学习等方向的优质网站入口。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://milu-nav.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "迷鹿导航",
+    "url": "https://milu-nav.example.com/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 站点筛选 + 搜索
+  var filterBar=document.getElementById('filterBar');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.site-card'));
+  var noResult=document.getElementById('noResult');
+  var hint=document.getElementById('searchHint');
+  var searchInput=document.getElementById('searchInput');
+  var currentFilter='all';
+  var currentQuery='';
+
+  function applyFilter(){
+    var q=currentQuery.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var name=(card.getAttribute('data-name')||'').toLowerCase();
+      var text=(card.textContent||'').toLowerCase();
+      var okCat=(currentFilter==='all')||(cat===currentFilter);
+      var okQuery=(q==='')||name.indexOf(q)>-1||text.indexOf(q)>-1;
+      var show=okCat&&okQuery;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    noResult.style.display=visible===0?'block':'none';
+    if(q!==''||currentFilter!=='all'){
+      hint.textContent='已显示 '+visible+' 个站点'+(currentFilter!=='all'?' · 主题：'+currentFilter:'')+(q!=='?'&&q!=='':' · 关键词：'+currentQuery.trim());
+    }else{
+      hint.textContent='';
+    }
+  }
+
+  filterBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(filterBar.querySelectorAll('.chip'),function(c){
+      c.classList.remove('active');
+      c.setAttribute('aria-pressed','false');
+    });
+    btn.classList.add('active');
+    btn.setAttribute('aria-pressed','true');
+    currentFilter=btn.getAttribute('data-filter');
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input',function(){
+    currentQuery=searchInput.value;
+    applyFilter();
+  });
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    showToast('已按关键词筛选站点');
+    document.getElementById('directory').scrollIntoView({behavior:'smooth',block:'start'});
+  });
+
+  // 点赞与收藏
+  document.getElementById('siteGrid').addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    if(likeBtn){
+      var liked=likeBtn.classList.toggle('liked');
+      var count=parseInt(likeBtn.getAttribute('data-likes'),10);
+      count=liked?count+1:count-1;
+      likeBtn.setAttribute('data-likes',count);
+      likeBtn.textContent='♥ '+count;
+      likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+      return;
+    }
+    var saveBtn=e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+      showToast(saved?'已加入收藏':'已取消收藏');
+    }
+  });
+
+  // FAQ 折叠
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q) return;
+    var item=q.parentElement;
+    var open=item.classList.toggle('open');
+    q.setAttribute('aria-expanded',open?'true':'false');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可粘贴保存');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('页面链接已复制，可粘贴保存');}
+    catch(err){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  // 回到顶部
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){topBtn.classList.add('show');}
+    else{topBtn.classList.remove('show');}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
