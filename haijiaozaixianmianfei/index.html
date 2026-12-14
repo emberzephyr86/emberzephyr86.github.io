@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角在线免费_影视资源在线观看_热门剧集高清免费播放</title>
+<meta name="description" content="海角在线免费提供高清影视剧集在线观看，热门剧集、经典电影、综艺动漫免费播放，无需注册即可畅享流畅观影体验。">
+<meta name="keywords" content="海角在线免费,海角在线观看,免费影视,高清剧集">
+<link rel="canonical" href="https://www.haijiao-online.example/">
+<meta property="og:title" content="海角在线免费_影视资源在线观看_热门剧集高清免费播放">
+<meta property="og:description" content="海角在线免费提供高清影视剧集在线观看，热门剧集、经典电影、综艺动漫免费播放。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1b4f9c;
+  --brand-dark:#12376e;
+  --accent:#e8542f;
+  --accent-soft:#fdece7;
+  --ink:#16202e;
+  --ink-soft:#4a5866;
+  --line:#e2e8f0;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(22,32,46,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+.wrap{width:min(1180px,92%);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#3a8de0);
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+}
+.main-nav{margin-left:auto}
+.nav-list{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--accent-soft);color:var(--brand-dark);outline:none}
+.nav-list a.active{color:var(--brand);font-weight:700;background:#eef4fd}
+.search-box{display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  width:170px;padding:.5rem .8rem;border:1px solid var(--line);
+  border-radius:9px;font-size:.9rem;background:#fff;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(27,79,156,.14);outline:none}
+.search-box button{
+  padding:.5rem .9rem;border:none;border-radius:9px;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:.9rem;transition:background .2s;
+}
+.search-box button:hover,.search-box button:focus-visible{background:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;width:42px;height:42px;border:1px solid var(--line);
+  background:#fff;border-radius:10px;cursor:pointer;font-size:1.2rem;color:var(--brand);
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#0f2f5f 0%,#1b4f9c 45%,#2f79d1 100%);
+  padding:3.6rem 0 3rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 65%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);margin-bottom:.5rem}
+.hero p{color:#d5e4f8;font-size:1.02rem;margin:0 0 1.2rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.4rem;border-radius:11px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:none;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#cf4220;transform:translateY(-2px);box-shadow:0 10px 22px rgba(232,84,47,.35)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px}
+.hero-stats{display:flex;gap:1.4rem;margin-top:.9rem;color:#e3eefc}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff}
+
+/* section */
+.section{padding:3rem 0}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.section-head h2{font-size:clamp(1.3rem,2.2vw,1.75rem);margin:0}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* filter chips */
+.chips{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.9rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* grid cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe8f3}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(18,55,110,.88);color:#fff;
+  font-size:.75rem;padding:.16rem .55rem;border-radius:6px;
+}
+.card-body{padding:.9rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:var(--ink-soft)}
+.card-actions{display:flex;gap:.5rem;margin-top:.3rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.34rem .68rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-soft);transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.liked{background:var(--accent-soft);border-color:#f3b6a5;color:var(--accent);font-weight:700}
+.mini-btn.saved{background:#eef4fd;border-color:#b7cff0;color:var(--brand);font-weight:700}
+.empty-tip{padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+/* feature / intro */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:box-shadow .22s,transform .22s;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.feature h3{font-size:1.05rem;color:var(--brand-dark)}
+.feature p{font-size:.92rem;color:var(--ink-soft);margin:0}
+.feature-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:#eef4fd;color:var(--brand);font-size:1.15rem;font-weight:800;margin-bottom:.8rem;
+}
+
+/* two column */
+.two-col{display:grid;grid-template-columns:1.35fr .65fr;gap:1.6rem;align-items:start}
+.article-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+.article-panel p{color:var(--ink-soft);font-size:.96rem}
+.article-panel h3{font-size:1.1rem;color:var(--brand-dark);margin-top:1.4rem}
+.side-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.side-panel h3{font-size:1.02rem;color:var(--brand-dark)}
+.rank-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.75rem}
+.rank-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.9rem;color:var(--ink-soft)}
+.rank-num{
+  flex:0 0 24px;height:24px;border-radius:7px;background:#eef4fd;color:var(--brand);
+  display:grid;place-items:center;font-size:.78rem;font-weight:700;
+}
+.rank-list li:nth-child(-n+3) .rank-num{background:var(--brand);color:#fff}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fafe}
+.faq-q .arrow{color:var(--brand);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#12376e,#1b4f9c);color:#fff;border-radius:18px;
+  padding:2.2rem;display:flex;gap:1.4rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.cta-band h2{margin:0 0 .3rem;font-size:1.45rem}
+.cta-band p{margin:0;color:#cfe0f7;font-size:.95rem}
+
+/* footer */
+.site-footer{background:#0e2444;color:#b9cbe4;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#8fa7c7;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#16202e;color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;z-index:200;
+  transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;z-index:80;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 8px 20px rgba(27,79,156,.35);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4%;
+  }
+  .main-nav.open{display:block}
+  .nav-list{flex-direction:column}
+  .search-box{width:100%;margin-left:0}
+  .search-box input{flex:1;width:auto}
+  .header-inner{flex-wrap:wrap}
+  .feature-grid{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2rem}
+  .section{padding:2.2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.5rem}
+}
+@media (max-width:480px){
+  .card-grid{grid-template-columns:1fr}
+  .hero-stats{gap:.9rem;font-size:.85rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="海角在线免费 首页">
+      <span class="logo-mark" aria-hidden="true">海</span>海角在线免费
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#library">热门片单</a></li>
+        <li><a href="#features">平台亮点</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#ranks">本周榜单</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内资源搜索">
+      <input type="search" id="searchInput" placeholder="搜索剧集 / 电影 / 综艺" aria-label="输入关键词搜索">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>海角在线免费，畅享高清影视在线观看</h1>
+        <p>海角在线免费聚合热播剧集、高分电影、热门综艺与经典动漫，打开网页即可播放，无需注册、无需安装客户端。稳定的播放线路与清晰的分集目录，让你随时随地找到想看的内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览热门片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,800+</strong><span>在线片目</span></div>
+          <div><strong>4 条</strong><span>备用播放线路</span></div>
+          <div><strong>99.6%</strong><span>高峰时段连通率</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://picsum.photos/seed/haijiao-hero/760/460" alt="海角在线免费首页推荐的高清剧集播放画面" loading="eager" width="760" height="460">
+        <p style="margin:.8rem 0 0;font-size:.88rem;color:#d5e4f8">今日编辑精选：都市情感剧《长街灯火》全 36 集已更新完结。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>热门片单，按类型快速筛选</h2>
+        <p>海角在线免费持续更新，点击分类标签即可筛选片目</p>
+      </div>
+      <div class="chips" id="chipGroup" role="group" aria-label="内容分类筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="drama">热播剧集</button>
+        <button class="chip" data-cat="movie">院线电影</button>
+        <button class="chip" data-cat="show">热门综艺</button>
+        <button class="chip" data-cat="anime">经典动漫</button>
+        <button class="chip" data-cat="doc">高分纪录</button>
+      </div>
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-cat="drama">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/hj1/600/380" alt="都市情感剧《长街灯火》剧照" loading="lazy" width="600" height="380"><span class="badge">剧集</span></div>
+          <div class="card-body">
+            <h3>长街灯火</h3>
+            <p>市井生活与亲情羁绊交织的年度现实题材大剧，36 集全。</p>
+            <div class="card-meta"><span>2026</span><span>已完结</span><span>都市</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-like="0">👍 赞 <span class="n">126</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/hj2/600/380" alt="科幻电影《潮汐协议》剧照" loading="lazy" width="600" height="380"><span class="badge">电影</span></div>
+          <div class="card-body">
+            <h3>潮汐协议</h3>
+            <p>深海科考站发生的离奇事件，一场关于信任的科幻悬疑之旅。</p>
+            <div class="card-meta"><span>2026</span><span>122 分钟</span><span>科幻</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-like="0">👍 赞 <span class="n">98</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="show">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/hj3/600/380" alt="热门综艺《周末慢生活》录制现场" loading="lazy" width="600" height="380"><span class="badge">综艺</span></div>
+          <div class="card-body">
+            <h3>周末慢生活</h3>
+            <p>四位好友在临海小城开一家咖啡馆，慢节奏治愈系真人秀。</p>
+            <div class="card-meta"><span>2026</span><span>更新至 9 期</span><span>生活</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-like="0">👍 赞 <span class="n">141</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="anime">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/hj4/600/380" alt="动画作品《星辰旅人》角色海报" loading="lazy" width="600" height="380"><span class="badge">动漫</span></div>
+          <div class="card-body">
+            <h3>星辰旅人</h3>
+            <p>少年驾驶旧飞船穿越星环，寻找失落故乡的原创国漫。</p>
+            <div class="card-meta"><span>2026</span><span>更新至 24 话</span><span>冒险</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-like="0">👍 赞 <span class="n">87</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/hj5/600/380" alt="纪录片《海岸线纪行》航拍画面" loading="lazy" width="600" height="380"><span class="badge">纪录</span></div>
+          <div class="card-body">
+            <h3>海岸线纪行</h3>
+            <p>沿中国海岸线行走三万里，记录渔港、灯塔与迁徙的鸟群。</p>
+            <div class="card-meta"><span>2026</span><span>全 6 集</span><span>自然</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-like="0">👍 赞 <span class="n">73</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/hj6/600/380" alt="悬疑剧《无声证词》剧照" loading="lazy" width="600" height="380"><span class="badge">剧集</span></div>
+          <div class="card-body">
+            <h3>无声证词</h3>
+            <p>法医与刑警联手破获连环旧案，节奏紧凑的悬疑罪案剧。</p>
+            <div class="card-meta"><span>2026</span><span>更新至 18 集</span><span>悬疑</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-like="0">👍 赞 <span class="n">112</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/hj7/600/380" alt="喜剧电影《临时合伙人》宣传剧照" loading="lazy" width="600" height="380"><span class="badge">电影</span></div>
+          <div class="card-body">
+            <h3>临时合伙人</h3>
+            <p>两个落魄中年人意外合伙开面馆，笑中带泪的市井喜剧。</p>
+            <div class="card-meta"><span>2025</span><span>108 分钟</span><span>喜剧</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-like="0">👍 赞 <span class="n">65</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="show">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/hj8/600/380" alt="音乐竞演综艺《回声现场》舞台画面" loading="lazy" width="600" height="380"><span class="badge">综艺</span></div>
+          <div class="card-body">
+            <h3>回声现场</h3>
+            <p>原创音乐人同台竞演，每期一首新歌现场首唱。</p>
+            <div class="card-meta"><span>2026</span><span>更新至 6 期</span><span>音乐</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-like="0">👍 赞 <span class="n">59</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的片目，请换一个关键词试试，或点击「全部」查看完整片单。</p>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>海角在线免费的五大平台亮点</h2>
+        <p>流畅、清晰、免打扰，是我们坚持的产品底线</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="feature-icon">免</div>
+          <h3>免费开放观看</h3>
+          <p>海角在线免费的剧集与电影资源对全部访客开放，不限观看时长，不设置试看门槛，打开页面即可进入正片播放。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">清</div>
+          <h3>多档清晰度可选</h3>
+          <p>支持标清、高清与超清三档切换，弱网环境自动降码率保障不卡顿，宽带环境下自动匹配更清晰的播放源。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">稳</div>
+          <h3>多线路智能切换</h3>
+          <p>每条片目配备 4 条以上播放线路，遇到加载缓慢可一键切换，播放器会记忆你上一次使用的线路。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">搜</div>
+          <h3>站内快速检索</h3>
+          <p>输入片名、演员或类型关键词即时过滤，搜索建议随输入实时刷新，找片时间平均缩短到十秒以内。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">序</div>
+          <h3>分集目录清晰</h3>
+          <p>剧集按上映时间与集数顺序排列，支持从末集往回追更，长剧集也有独立的选集面板，追剧不易错集。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">净</div>
+          <h3>轻量无干扰界面</h3>
+          <p>页面结构精简，去除多余装饰元素，深色与浅色环境下都能清晰辨认标题与进度条，长时间观看不累眼。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>观影指南：如何用好海角在线免费</h2>
+        <p>三分钟了解筛选、收藏与播放的全流程</p>
+      </div>
+      <div class="two-col">
+        <article class="article-panel">
+          <h3>第一步：按类型与关键词定位内容</h3>
+          <p>进入首页后，先看热门片单区域。点击「热播剧集」「院线电影」「热门综艺」「经典动漫」「高分纪录」等标签，可以快速缩小范围。若你已经知道想看什么，直接在页面右上的搜索框输入片名或演员姓名，结果会随输入实时过滤，无需等待页面跳转。海角在线免费的检索支持模糊匹配，输入错别字也能给出相近结果。</p>
+
+          <h3>第二步：收藏与点赞管理你的片单</h3>
+          <p>每张卡片下方都有点赞与收藏两个按钮。点赞用于表达对这部作品的评价，数字会即时变化；收藏则把片目标记到你的个人片单。收藏状态在同一浏览器内会被记住，下次打开时仍保留你标记过的内容。追更中的长剧集建议先收藏，避免在大量更新中错过最新一集。</p>
+
+          <h3>第三步：选择合适的清晰度与线路</h3>
+          <p>播放器默认使用自适应清晰度，如果你在移动数据网络下观看，建议手动切换到标清以节省流量；在家中宽带下则可以开启超清，画面细节与字幕边缘都更锐利。若视频长时间停在缓冲状态，点击播放器右上角切换备用线路，通常就能恢复流畅。海角在线免费的多线路机制覆盖了不同运营商环境，切换后会记住你的选择。</p>
+
+          <h3>第四步：移动端的使用建议</h3>
+          <p>手机上观看时，页面会自动折叠顶部导航，点击右上角菜单按钮即可展开全部栏目。横屏建议，可以让画面铺满整屏。为避免误触，选集面板采用浮层设计，点击空白处即关闭。若在户外使用，建议佩戴耳机并关闭其他占用网络的 App，以获得更稳定的播放体验。</p>
+
+          <h3>关于内容更新节奏</h3>
+          <p>剧集每日固定时段更新，综艺按播出日同步上架，电影则在上线后尽快补齐资源。新的片源进入站内后会保留一段推荐观察期，帮助用户发现近期口碑较好的作品。</p>
+        </article>
+
+        <aside class="side-panel">
+          <h3>快速上手清单</h3>
+          <ul class="rank-list">
+            <li><span class="rank-num">1</span><span>点击分类标签筛选片目类型</span></li>
+            <li><span class="rank-num">2</span><span>使用站内搜索框输入片名</span></li>
+            <li><span class="rank-num">3</span><span>点击收藏保存到个人片单</span></li>
+            <li><span class="rank-num">4</span><span>根据网络状况切换清晰度</span></li>
+            <li><span class="rank-num">5</span><span>卡顿时切换备用播放线路</span></li>
+          </ul>
+          <p style="font-size:.88rem;color:var(--ink-soft);margin-top:1rem">本页片单与说明仅作内容展示之用，播放行为请遵守所在地区的相关规定。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ranks">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>本周热播榜单</h2>
+        <p>依据站内播放热度与点赞数综合排序</p>
+      </div>
+      <div class="two-col">
+        <div class="article-panel">
+          <h3>剧集榜：现实题材持续领跑</h3>
+          <p>本周剧集榜前列由《长街灯火》占据，这部以老街改造为背景的作品凭借细腻的生活质感收获大量讨论，观众尤其认可其对邻里关系的刻画。《无声证词》紧随其后，其密闭空间推理与快节奏剪辑在同类题材中形成了明显区隔。第三位是季播剧《山那边有风》，讲述支教教师在偏远山区的十年经历。三部作品题材各异，却都保持了较稳定的更新节奏。</p>
+
+          <h3>电影榜：科幻与喜剧形成对冲</h3>
+          <p>电影方面，《潮汐协议》以深海设定与克制的叙事成为本周话题作品，影片对科考站内部人际关系的处理较为扎实；喜剧《临时合伙人》则靠生活化的笑点维持了较高的完播率。两者一冷一暖，构成了本周电影区的两大主力。另有小成本公路片《公路尽头是海》在口碑推动下上升至第五位。</p>
+
+          <h3>综艺与动漫：长线内容更受欢迎</h3>
+          <p>综艺方面，《周末慢生活》凭借慢节奏获得稳定观众群，《回声现场》则靠原创音乐现场吸引年轻听众。动漫区《星辰旅人》更新至 24 话后仍维持较高讨论热度，其美术风格与配乐被认为在同类型作品中相当突出。纪录片《海岸线纪行》虽受众相对小众，但因其海洋题材与航拍画面，长期稳定在榜单中部。</p>
+        </div>
+        <aside class="side-panel">
+          <h3>综合人气前六</h3>
+          <ul class="rank-list">
+            <li><span class="rank-num">1</span><span>长街灯火 · 都市剧集</span></li>
+            <li><span class="rank-num">2</span><span>无声证词 · 悬疑剧集</span></li>
+            <li><span class="rank-num">3</span><span>潮汐协议 · 科幻电影</span></li>
+            <li><span class="rank-num">4</span><span>周末慢生活 · 生活综艺</span></li>
+            <li><span class="rank-num">5</span><span>临时合伙人 · 喜剧电影</span></li>
+            <li><span class="rank-num">6</span><span>星辰旅人 · 原创动漫</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题解答</h2>
+        <p>关于海角在线免费的使用疑问集中说明</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">海角在线免费需要注册或付费吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>不需要。海角在线免费的页面内容对全部访客开放，观看过程无需账号登录，也不设付费门槛。部分收藏与偏好设置会保存在本地浏览器中，不影响正常使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">播放卡顿应该怎么处理？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>优先尝试在播放器中切换到备用线路，其次将清晰度下调一档。如果仍然卡顿，可检查本地网络是否被其他应用占用，或改用有线、5G 等更稳定的网络环境后重新加载页面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">剧集更新是否有固定时间？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>剧集通常每日固定时段更新，综艺按播出日同步上架，电影在上线后尽快补齐资源。更新时间会因片方安排略有浮动，建议将追更中的作品加入收藏，便于及时查看最新集数。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的片单会丢失吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>收藏记录保存在当前浏览器本地。如果更换设备或清除浏览器数据，记录会随之清空，这是本地存储机制的正常表现。建议在更换设备前记录下想继续观看的片名。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索找不到想看的片目怎么办？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以尝试缩短关键词，例如只输入片名中的两三个字；也可以改用演员姓名或类型词进行检索。若仍无结果，说明该资源暂未收录，可在片单中浏览同类型的其他推荐内容。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cta">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>现在就开始你的观影时间</h2>
+          <p>海角在线免费，高清影视在线观看，热门剧集免费播放，打开即看。</p>
+        </div>
+        <a class="btn btn-primary" href="#library">进入热门片单</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>海角在线免费</h4>
+        <p style="font-size:.9rem;margin:0">海角在线免费是一个影视内容展示与导航页面，聚合剧集、电影、综艺、动漫与纪录片片单，提供清晰的分集目录与稳定的播放指引，帮助用户更快找到想看的内容。</p>
+      </div>
+      <div>
+        <h4>热门栏目</h4>
+        <ul>
+          <li><a href="#library">热门片单</a></li>
+          <li><a href="#ranks">本周热播榜单</a></li>
+          <li><a href="#features">平台亮点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容类型</h4>
+        <ul>
+          <li><a href="#library">热播剧集</a></li>
+          <li><a href="#library">院线电影</a></li>
+          <li><a href="#library">热门综艺与动漫</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海角在线免费 · 内容仅作展示与导航之用</span>
+      <span>页面信息更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},1800);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  /* 卡片过滤 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all';
+  var currentQuery='';
+
+  function applyFilter(){
+    var shown=0;
+    cards.forEach(function(card){
+      var catMatch=currentCat==='all'||card.dataset.cat===currentCat;
+      var text=card.textContent.toLowerCase();
+      var qMatch=!currentQuery||text.indexOf(currentQuery)>-1;
+      var ok=catMatch&&qMatch;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyTip.style.display=shown?'none':'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('searchInput');
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    currentQuery=searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentQuery){
+      var n=0;
+      cards.forEach(function(c){if(c.style.display!=='none')n++;});
+      toast(n>0?'找到 '+n+' 个相关片目':'未找到匹配片目，请更换关键词');
+      document.getElementById('library').scrollIntoView({behavior:'smooth'});
+    }else{
+      toast('已恢复显示全部片单');
+    }
+  });
+  searchInput.addEventListener('input',function(){
+    currentQuery=searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.n');
+      var n=parseInt(numEl.textContent,10);
+      var liked=btn.classList.toggle('liked');
+      numEl.textContent=liked?n+1:n-1;
+      toast(liked?'感谢你的点赞':'已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      toast(saved?'已加入你的片单':'已从片单移除');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"海角在线免费",
+      "alternateName":"海角在线免费影视导航",
+      "url":"https://www.haijiao-online.example/",
+      "inLanguage":"zh-CN",
+      "description":"海角在线免费提供高清影视剧集在线观看，热门剧集、经典电影、综艺动漫免费播放。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.haijiao-online.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"海角在线免费",
+      "url":"https://www.haijiao-online.example/",
+      "description":"面向影视剧集爱好者的内容展示与导航平台。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"海角在线免费需要注册或付费吗？","acceptedAnswer":{"@type":"Answer","text":"不需要，页面内容对全部访客开放，观看无需账号登录，也不设付费门槛。"}},
+        {"@type":"Question","name":"播放卡顿应该怎么处理？","acceptedAnswer":{"@type":"Answer","text":"可切换备用播放线路、下调清晰度或检查本地网络是否被占用。"}},
+        {"@type":"Question","name":"剧集更新是否有固定时间？","acceptedAnswer":{"@type":"Answer","text":"剧集每日固定时段更新，综艺按播出日同步上架，电影上线后尽快补齐资源。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
