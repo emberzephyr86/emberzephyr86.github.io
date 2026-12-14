@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大陆特一片_正宗川渝风味零食_大陆特一片品牌官网</title>
+<meta name="description" content="大陆特一片官方品牌站，专注川渝风味手撕肉片与麻辣零食，精选原料、传统工艺、独立包装，为年轻消费者提供地道麻辣鲜香的休闲食品体验。">
+<meta name="keywords" content="大陆特一片,川渝风味零食,手撕肉片,麻辣零食,休闲食品">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.daluteyipian.com/">
+<meta property="og:title" content="大陆特一片_正宗川渝风味零食_大陆特一片品牌官网">
+<meta property="og:description" content="大陆特一片官方品牌站，专注川渝风味手撕肉片与麻辣零食，精选原料、传统工艺、独立包装。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "大陆特一片",
+  "alternateName": "大陆特一片零食",
+  "description": "大陆特一片是专注川渝风味手撕肉片与麻辣休闲零食的品牌，主打麻辣鲜香与独立小包装。",
+  "url": "https://www.daluteyipian.com/",
+  "logo": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=400&q=70",
+  "slogan": "一片入魂，麻辣有道",
+  "foundingDate": "2016",
+  "areaServed": "中国大陆",
+  "sameAs": [
+    "https://weibo.com/",
+    "https://www.douyin.com/"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#c8102e;
+  --brand-dark:#8e0b20;
+  --brand-soft:#fdecef;
+  --accent:#f2a63b;
+  --ink:#1d1f27;
+  --ink-2:#4a4f5c;
+  --ink-3:#737a8a;
+  --line:#e6e3e8;
+  --bg:#f7f5f8;
+  --bg-2:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,31,39,.09);
+  --shadow-sm:0 4px 14px rgba(29,31,39,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;
+  color:var(--brand);font-weight:700;text-transform:uppercase;
+  background:var(--brand-soft);padding:.3em .9em;border-radius:999px;margin-bottom:1rem;
+}
+.section{padding:clamp(3rem,6vw,5.5rem) 0}
+.section-head{max-width:760px;margin-bottom:2.4rem}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.2rem)}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* ===== 顶部导航 ===== */
+.topbar{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:66px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo .dot{
+  width:28px;height:28px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-2);font-weight:500;transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+.nav-links a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.nav-cta{
+  background:var(--brand);color:#fff !important;padding:.55rem 1.1rem !important;
+  border-radius:999px;font-weight:600;
+}
+.nav-cta:hover{background:var(--brand-dark) !important;color:#fff !important}
+.burger{
+  display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;
+  border-radius:12px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 460px at 78% -12%, rgba(242,166,59,.30), transparent 62%),
+    radial-gradient(900px 420px at 4% 8%, rgba(200,16,46,.18), transparent 60%),
+    linear-gradient(160deg,#fff 0%,#f7f5f8 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,4vw,3.4rem);
+  align-items:center;padding:clamp(2.6rem,6vw,5rem) 0;
+}
+.hero h1{font-size:clamp(1.95rem,4.6vw,3.1rem);letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.8rem;padding:0;list-style:none}
+.hero-tags li{
+  font-size:.85rem;padding:.3rem .8rem;border-radius:999px;
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.75rem 1.6rem;font-weight:700;font-size:.95rem;border:1.5px solid transparent;
+  cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(200,16,46,.25)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:rgba(200,16,46,.28)}
+.btn-ghost:hover{background:var(--brand-soft);border-color:var(--brand)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;
+}
+.hero-stat{
+  position:absolute;left:-10px;bottom:-18px;background:#fff;border-radius:14px;
+  padding:.8rem 1.1rem;box-shadow:var(--shadow-sm);border:1px solid var(--line);
+  display:flex;gap:1.2rem;font-size:.82rem;color:var(--ink-3);
+}
+.hero-stat b{display:block;font-size:1.15rem;color:var(--brand);line-height:1.2}
+
+/* ===== 数据条 ===== */
+.stats{background:var(--brand-dark);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0}
+.stat-item{text-align:center}
+.stat-item b{display:block;font-size:clamp(1.3rem,2.6vw,1.8rem);letter-spacing:.01em}
+.stat-item span{font-size:.82rem;opacity:.82}
+
+/* ===== 品牌故事 ===== */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow-sm)}
+.about-list{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;gap:.9rem}
+.about-list li{display:flex;gap:.8rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+.about-list .ico{
+  flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:var(--brand-soft);
+  color:var(--brand);display:grid;place-items:center;font-size:.8rem;font-weight:800;margin-top:.2rem;
+}
+
+/* ===== 产品卡片 ===== */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem 1.05rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--bg-2);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(200,16,46,.28)}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/11;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:12px;left:12px;background:rgba(200,16,46,.94);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.22rem .65rem;border-radius:999px;letter-spacing:.02em;
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.08rem;margin-bottom:.35rem}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem}
+.card-meta{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  font-size:.82rem;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:.8rem;
+}
+.heart{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;
+  font-size:.82rem;cursor:pointer;font-family:inherit;color:var(--ink-2);transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.heart:hover{border-color:var(--brand);color:var(--brand)}
+.heart[data-on="1"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:700}
+.heart:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.no-result{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2.4rem;
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.95rem;
+}
+
+/* ===== 风味解析 ===== */
+.flavor{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.flavor-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.flavor-item{
+  background:var(--bg);border-radius:var(--radius);padding:1.5rem 1.3rem;
+  border:1px solid var(--line);transition:.25s;
+}
+.flavor-item:hover{background:#fff;box-shadow:var(--shadow-sm);transform:translateY(-4px)}
+.flavor-item .num{
+  font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.14em;
+}
+.flavor-item h3{font-size:1.02rem;margin:.4rem 0 .5rem}
+.flavor-item p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* ===== 资讯 ===== */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.4rem;display:grid;grid-template-columns:auto 1fr auto;gap:1.1rem;
+  align-items:center;transition:.22s;
+}
+.news-item:hover{box-shadow:var(--shadow-sm);border-color:rgba(200,16,46,.26)}
+.news-date{
+  text-align:center;background:var(--brand-soft);color:var(--brand-dark);border-radius:12px;
+  padding:.5rem .8rem;min-width:64px;font-weight:700;font-size:.78rem;line-height:1.4;
+}
+.news-date b{display:block;font-size:1.25rem;line-height:1.1}
+.news-item h3{font-size:1rem;margin:0 0 .2rem}
+.news-item p{font-size:.87rem;color:var(--ink-3);margin:0}
+.news-item .arrow{color:var(--brand);font-weight:800;font-size:1.1rem}
+.reveal-more{display:none}
+.reveal-more.open{display:block}
+.more-wrap{text-align:center;margin-top:1.6rem}
+
+/* ===== FAQ ===== */
+.faq{max-width:860px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .sign{color:var(--brand);font-size:1.3rem;line-height:1;transition:.25s;flex:0 0 auto}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* ===== 评价 ===== */
+.voices{background:var(--bg-2);border-top:1px solid var(--line)}
+.voice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.voice{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+}
+.voice p{font-size:.92rem;color:var(--ink-2);margin-bottom:1rem}
+.voice .who{display:flex;align-items:center;gap:.7rem;font-size:.84rem;color:var(--ink-3)}
+.avatar{
+  width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-weight:700;font-size:.85rem;flex:0 0 auto;
+}
+.voice .who b{color:var(--ink);display:block;font-size:.9rem}
+
+/* ===== CTA ===== */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 62%,#e0392f);
+  color:#fff;border-radius:22px;padding:clamp(2rem,5vw,3.4rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem;font-size:clamp(1.35rem,2.8vw,1.9rem)}
+.cta-band p{color:rgba(255,255,255,.86);margin:0;font-size:.95rem;max-width:42em}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn-white{background:#fff;color:var(--brand-dark)}
+.btn-white:hover{background:#ffe9ec;transform:translateY(-2px)}
+.btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-line:hover{background:rgba(255,255,255,.14)}
+
+/* ===== 页脚 ===== */
+.footer{background:#15161c;color:#b9bdc8;padding:clamp(2.6rem,5vw,3.8rem) 0 0;margin-top:0;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem;padding-bottom:2.4rem}
+.footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem}
+.footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.footer a{color:#b9bdc8;transition:.2s}
+.footer a:hover{color:#fff}
+.footer .brand-line{color:#fff;font-weight:800;font-size:1.1rem;margin-bottom:.6rem}
+.footer p{color:#9aa0ad;font-size:.86rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);padding:1.2rem 0;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8b919e;
+}
+
+/* ===== 回到顶部 & Toast ===== */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(200,16,46,.35);opacity:0;pointer-events:none;transition:.3s;
+  z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;top:82px;transform:translate(-50%,-16px);
+  background:#1d1f27;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.87rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:.28s;z-index:200;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .hero-figure img{aspect-ratio:16/10}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .flavor-grid{grid-template-columns:repeat(2,1fr)}
+  .voice-grid{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr;text-align:left}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:66px;left:0;right:0;background:#fff;
+    flex-direction:column;align-items:stretch;gap:.1rem;
+    padding:.7rem 4vw 1.1rem;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-sm);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem;border-radius:10px}
+  .nav-cta{text-align:center;margin-top:.4rem}
+  .burger{display:flex}
+  .stats .wrap{grid-template-columns:repeat(2,1fr);row-gap:1.4rem}
+  .news-item{grid-template-columns:auto 1fr;gap:.9rem}
+  .news-item .arrow{display:none}
+  .hero-stat{position:static;margin-top:1rem;justify-content:space-around}
+  .cards{gap:1rem}
+}
+@media (max-width:560px){
+  body{font-size:15.5px}
+  .cards{grid-template-columns:1fr}
+  .flavor-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 auto;justify-content:center}
+  .cta-actions .btn{flex:1 1 auto;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <span class="dot" aria-hidden="true">特</span>
+      大陆特一片
+    </a>
+    <button class="burger" id="burger" aria-label="展开菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#flavor">风味解析</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact" class="nav-cta">商务合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">川渝风味 · 手撕肉片</span>
+        <h1 id="heroTitle">大陆特一片，把<em>麻辣鲜香</em>做成一片一片的好零食</h1>
+        <p class="lead">大陆特一片深耕川渝风味休闲零食，以手撕肉片为核心品类，坚持精选原料与慢工卤制，让每一片都入味均匀、层次分明。从办公室下午茶到户外露营补给，一片入口，麻辣有道。</p>
+        <ul class="hero-tags">
+          <li>手工撕制</li>
+          <li>独立小包装</li>
+          <li>低温慢卤</li>
+          <li>麻辣·香辣·藤椒</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看产品系列</a>
+          <a class="btn btn-ghost" href="#story">了解品牌故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=1000&q=70"
+             alt="大陆特一片川渝风味手撕肉片零食摆盘展示" width="1000" height="750" fetchpriority="high">
+        <figcaption class="hero-stat">
+          <div><b>9 年</b>风味沉淀</div>
+          <div><b>30+</b>城市在售</div>
+          <div><b>4.8 分</b>用户口碑</div>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="stats" aria-label="品牌数据">
+    <div class="wrap">
+      <div class="stat-item"><b>2016</b><span>品牌创立</span></div>
+      <div class="stat-item"><b>12 款</b><span>在售单品</span></div>
+      <div class="stat-item"><b>2600+</b><span>线下零售网点</span></div>
+      <div class="stat-item"><b>98%</b><span>复购满意度</span></div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section class="section" id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About Us</span>
+        <h2 id="storyTitle">从一间卤味小作坊，到大陆特一片的风味坚持</h2>
+        <p>大陆特一片诞生于川渝街巷的卤味香气里。创始团队用九年时间，把“做一片好吃的肉片”这件事，拆解成原料、卤汁、撕制、包装四个可被检验的环节。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>一片肉片的三道功夫</h3>
+          <p>第一道是选料。大陆特一片坚持选用纹理清晰的优质肉源，去除多余筋膜，保证手撕后纤维完整、咀嚼有韧性但不柴。第二道是卤制，采用低温慢卤工艺，让香料的气息层层渗入，而不是停留在表面。第三道是撕制，沿肌肉纹理手工撕成均匀薄片，让每一口的厚薄与入味程度保持稳定。</p>
+          <p>与追求极致刺激的做法不同，大陆特一片更在意“辣的层次”。入口是辣椒的香，随后是花椒的麻，最后留下卤汁的回甘。这种收放有度的味觉节奏，让产品既能满足嗜辣人群，也能被刚接触川渝风味的消费者接受。</p>
+          <ul class="about-list">
+            <li><span class="ico">01</span><div><strong>原料可追溯：</strong>每批原料建立来源档案，从入库到成品留样检测。</div></li>
+            <li><span class="ico">02</span><div><strong>配方稳定：</strong>卤汁配比标准化管理，减少批次风味差异。</div></li>
+            <li><span class="ico">03</span><div><strong>包装友好：</strong>独立小包装设计，开封不脏手，携带更方便。</div></li>
+          </ul>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=900&q=70"
+               alt="大陆特一片卤制车间里整齐摆放的川渝风味肉片原料" width="900" height="700" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品系列 -->
+  <section class="section" id="products" aria-labelledby="productsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Products</span>
+        <h2 id="productsTitle">大陆特一片产品系列：按口味挑选你的那一片</h2>
+        <p>从经典麻辣到清爽藤椒，从手撕肉片到佐餐小食，用不同辣度与口感覆盖一天中的多个零食场景。点击标签即可筛选，收藏喜欢的那一款。</p>
+      </div>
+      <div class="filters" role="group" aria-label="产品标签筛选">
+        <button class="chip" data-filter="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="麻辣" aria-pressed="false">麻辣</button>
+        <button class="chip" data-filter="香辣" aria-pressed="false">香辣</button>
+        <button class="chip" data-filter="藤椒" aria-pressed="false">藤椒</button>
+        <button class="chip" data-filter="佐餐" aria-pressed="false">佐餐</button>
+      </div>
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="麻辣">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=70"
+                 alt="大陆特一片经典麻辣手撕肉片产品特写" width="700" height="480" loading="lazy">
+            <span class="badge">招牌</span>
+          </div>
+          <div class="card-body">
+            <h3>经典麻辣手撕肉片</h3>
+            <p>牛油与二荆条辣椒炒香打底，花椒提麻，卤香收尾。厚薄均匀的肉片入口先香后麻，是大陆特一片最受欢迎的基础款。</p>
+            <div class="card-meta">
+              <span>辣度 ★★★★</span>
+              <button class="heart" data-on="0" data-count="1286" aria-pressed="false">♡ 1286</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="香辣">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1625938145744-e380515399b7?auto=format&fit=crop&w=700&q=70"
+                 alt="大陆特一片香辣风味肉片与辣椒香料搭配展示" width="700" height="480" loading="lazy">
+            <span class="badge">人气</span>
+          </div>
+          <div class="card-body">
+            <h3>香辣原切肉片</h3>
+            <p>降低麻感、突出辣椒香气，适合偏好香而不燥的消费者。肉片纤维清晰，越嚼越香，配茶配酒都合拍。</p>
+            <div class="card-meta">
+              <span>辣度 ★★★</span>
+              <button class="heart" data-on="0" data-count="964" aria-pressed="false">♡ 964</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="藤椒">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70"
+                 alt="大陆特一片藤椒风味手撕肉片清爽摆盘" width="700" height="480" loading="lazy">
+            <span class="badge">清爽</span>
+          </div>
+          <div class="card-body">
+            <h3>藤椒轻麻手撕片</h3>
+            <p>以藤椒的清麻为主线，减少油脂感，尾调带一丝青草香。适合夏天或口味偏清淡的场景，是入门川渝风味的好选择。</p>
+            <div class="card-meta">
+              <span>辣度 ★★</span>
+              <button class="heart" data-on="0" data-count="731" aria-pressed="false">♡ 731</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="麻辣">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=700&q=70"
+                 alt="大陆特一片厚切麻辣肉片独立包装产品" width="700" height="480" loading="lazy">
+            <span class="badge">新品</span>
+          </div>
+          <div class="card-body">
+            <h3>厚切麻辣一片装</h3>
+            <p>更厚的切面带来更饱满的咀嚼感，卤汁在纤维间停留更久。一片一袋，随手放进包里就是一份体面的补给。</p>
+            <div class="card-meta">
+              <span>辣度 ★★★★★</span>
+              <button class="heart" data-on="0" data-count="512" aria-pressed="false">♡ 512</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="佐餐">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=70"
+                 alt="大陆特一片佐餐肉片搭配米饭的川味餐桌场景" width="700" height="480" loading="lazy">
+            <span class="badge">佐餐</span>
+          </div>
+          <div class="card-body">
+            <h3>佐餐小片装</h3>
+            <p>咸度与辣度下调，专为拌饭、拌面、夹馒头设计。小片形态更容易与主食融合，一餐一袋刚刚好。</p>
+            <div class="card-meta">
+              <span>辣度 ★★</span>
+              <button class="heart" data-on="0" data-count="684" aria-pressed="false">♡ 684</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="香辣">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=700&q=70"
+                 alt="大陆特一片香辣手撕肉片分享装礼盒" width="700" height="480" loading="lazy">
+            <span class="badge">分享</span>
+          </div>
+          <div class="card-body">
+            <h3>香辣分享礼盒</h3>
+            <p>六种口味混合装，独立分袋，适合办公室、露营与节日走访。礼盒内附风味卡片，随手一盒就是一份川渝心意。</p>
+            <div class="card-meta">
+              <span>辣度 ★★★</span>
+              <button class="heart" data-on="0" data-count="1093" aria-pressed="false">♡ 1093</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult" hidden>暂时没有匹配的产品，试试其他标签。</div>
+    </div>
+  </section>
+
+  <!-- 风味解析 -->
+  <section class="section flavor" id="flavor" aria-labelledby="flavorTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Flavor Notes</span>
+        <h2 id="flavorTitle">大陆特一片的风味四重奏</h2>
+        <p>川渝风味不是单一的刺激，而是香、麻、辣、鲜相互支撑的结构。大陆特一片把这种结构拆成四个维度，让每一款产品都有清晰的味觉坐标。</p>
+      </div>
+      <div class="flavor-grid">
+        <article class="flavor-item">
+          <span class="num">01 / 香</span>
+          <h3>辣椒炒香的底气</h3>
+          <p>选用香气突出的干辣椒低温焙炒，让香气先于辣感抵达，避免只剩下呛口的刺激。</p>
+        </article>
+        <article class="flavor-item">
+          <span class="num">02 / 麻</span>
+          <h3>花椒的呼吸感</h3>
+          <p>花椒分次投放，保留清麻的层次，麻感在口腔中缓慢铺开，而不是一瞬间的麻木。</p>
+        </article>
+        <article class="flavor-item">
+          <span class="num">03 / 辣</span>
+          <h3>可调的辣度梯度</h3>
+          <p>从两星清爽到五星酣畅，大陆特一片用不同配方覆盖多种接受度，让新朋友也能找到舒适区。</p>
+        </article>
+        <article class="flavor-item">
+          <span class="num">04 / 鲜</span>
+          <h3>卤汁的回甘</h3>
+          <p>卤汁中加入多种香辛料与基础调味慢火收味，尾调带出肉本身的鲜甜，让辣不至于孤立无援。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">News</span>
+        <h2 id="newsTitle">大陆特一片品牌资讯与风味观察</h2>
+        <p>记录与产品、产地、消费场景相关的动态，帮助你更全面地了解大陆特一片这一片零食背后的故事。</p>
+      </div>
+      <div class="news-list" id="newsList">
+        <article class="news-item">
+          <div class="news-date"><b>12</b>2026-12</div>
+          <div>
+            <h3>大陆特一片冬季限定“暖辣”系列上线</h3>
+            <p>针对冬季消费场景，新增微辣回甘配方，适配热饮与火锅后的味觉间隔。</p>
+          </div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>26</b>2026-11</div>
+          <div>
+            <h3>手撕肉片工艺升级：卤制时间延长至八小时</h3>
+            <p>慢卤让肉片纤维更舒展，入味更均匀，咀嚼时的回香表现得到用户正面反馈。</p>
+          </div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>09</b>2026-11</div>
+          <div>
+            <h3>大陆特一片走进城市露营市集</h3>
+            <p>轻便独立包装成为户外场景的高频选择，现场提供藤椒与香辣两款试吃。</p>
+          </div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </article>
+        <div class="reveal-more" id="revealMore">
+          <div class="news-list" style="margin-top:1rem">
+            <article class="news-item">
+              <div class="news-date"><b>21</b>2026-10</div>
+              <div>
+                <h3>风味实验室开放日：一次关于“辣度梯度”的讨论</h3>
+                <p>品牌邀请消费者参与感官评测，收集对麻辣、香辣、藤椒三条产品线的偏好数据。</p>
+              </div>
+              <span class="arrow" aria-hidden="true">→</span>
+            </article>
+            <article class="news-item">
+              <div class="news-date"><b>08</b>2026-10</div>
+              <div>
+                <h3>独立小包装科普：为什么一片一袋更受欢迎</h3>
+                <p>从携带、控量到分享便利性，解析小包装在休闲零食消费中的价值。</p>
+              </div>
+              <span class="arrow" aria-hidden="true">→</span>
+            </article>
+          </div>
+        </div>
+      </div>
+      <div class="more-wrap">
+        <button class="btn btn-ghost" id="moreNews" aria-expanded="false">展开更多资讯</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑 -->
+  <section class="section voices" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Voices</span>
+        <h2 id="voiceTitle">他们这样评价大陆特一片</h2>
+        <p>来自真实消费场景的反馈，被品牌记录下来，也持续影响着产品的调整方向。</p>
+      </div>
+      <div class="voice-grid">
+        <article class="voice">
+          <p>“最惊喜的是入味均匀，撕开的每一丝纤维都有味道，不像有些零食只有表面咸辣。办公室里一盒很快就见底了。”</p>
+          <div class="who"><span class="avatar">林</span><div><b>林女士</b>互联网运营 · 成都</div></div>
+        </article>
+        <article class="voice">
+          <p>“藤椒款很适合我这种怕太辣又想吃点川味的。清麻不齁，下午写方案的时候来两片，人一下就精神了。”</p>
+          <div class="who"><span class="avatar">陈</span><div><b>陈先生</b>设计师 · 杭州</div></div>
+        </article>
+        <article class="voice">
+          <p>“露营带给朋友吃，独立包装很省事，不用担心手上都是油。厚切那片嚼起来很过瘾，已经被我加进常备名单。”</p>
+          <div class="who"><span class="avatar">周</span><div><b>周女士</b>高校教师 · 重庆</div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于大陆特一片的常见问题</h2>
+        <p>从口味选择到储存方式，这里整理了消费者最关心的问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">大陆特一片的辣度怎么选？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>初次尝试建议从藤椒轻麻款开始，麻感清爽、辣度较低；日常爱吃辣的可选经典麻辣手撕肉片；追求强刺激则适合厚切麻辣一片装。礼盒装内含多种口味，适合与朋友一起对比。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">产品是否需要冷藏？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>未开封的独立小包装常温避光保存即可，开封后建议尽快食用完毕。若环境温度较高或湿度较大，可放入冰箱冷藏，取出后稍回温口感更佳。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“手撕”工艺有什么特别之处？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>沿肌肉纹理手工撕制能让纤维保持自然走向，比机器切片更容易吸附卤汁，同时咀嚼时更有层次感。这也是大陆特一片坚持手撕工艺的原因。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否适合儿童食用？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>大陆特一片产品整体偏麻辣风味，更建议成年人食用。小朋友可以尝试佐餐小片装中辣度较低的口味，并注意在成人看护下适量食用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何联系商务与团购合作？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可通过页脚邮箱提交合作意向，注明公司名称、需求场景与预估数量，品牌商务团队会在工作日两个工作日内回复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把大陆特一片带进你的场景</h2>
+          <p>无论是便利店货架、办公室零食柜，还是节日伴手礼，大陆特一片都提供灵活的合作方案。留下需求，我们为你的场景匹配合适的规格与口味组合。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-white" id="shareBtn">分享本页</button>
+          <button class="btn btn-line" id="copyBtn">复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-line">大陆特一片</div>
+        <p>专注川渝风味手撕肉片与麻辣休闲零食，以精选原料与慢工卤制，为年轻人提供一片一片的麻辣鲜香。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#products">产品系列</a></li>
+          <li><a href="#flavor">风味解析</a></li>
+          <li><a href="#news">品牌资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>产品分类</h4>
+        <ul>
+          <li><a href="#products">麻辣手撕肉片</a></li>
+          <li><a href="#products">香辣原切肉片</a></li>
+          <li><a href="#products">藤椒轻麻系列</a></li>
+          <li><a href="#products">佐餐小片装</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>商务合作：business@daluteyipian.com</li>
+          <li>消费者服务：400-800-0000</li>
+          <li>服务时间：工作日 9:00–18:00</li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 大陆特一片 品牌官网 · 保留所有权利</span>
+      <span>川渝风味零食 · 手撕肉片 · 休闲食品</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起菜单' : '展开菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 产品标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var ok = (f === '全部') || (card.getAttribute('data-cat') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      noResult.hidden = shown !== 0;
+    });
+  });
+
+  /* 点赞 / 收藏切换 */
+  document.querySelectorAll('.heart').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === '1';
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var next = on ? base : base + 1;
+      btn.setAttribute('data-on', on ? '0' : '1');
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = (on ? '♡ ' : '♥ ') + next;
+      showToast(on ? '已取消收藏' : '已收藏这款产品');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){
+        panel.style.maxHeight = '0px';
+      }else{
+        panel.style.maxHeight = panel.scrollHeight + 40 + 'px';
+      }
+    });
+  });
+
+  /* 展开更多资讯 */
+  var moreNews = document.getElementById('moreNews');
+  var revealMore = document.getElementById('revealMore');
+  moreNews.addEventListener('click', function(){
+    var open = revealMore.classList.toggle('open');
+    moreNews.setAttribute('aria-expanded', open ? 'true' : 'false');
+    moreNews.textContent = open ? '收起资讯' : '展开更多资讯';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, url: url }).catch(function(){});
+    }else{
+      showToast('可复制页面链接分享给朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 首屏锚点平滑实现兜底 */
+  document.getElementById('top');
+})();
+</script>
+</body>
+</html>
